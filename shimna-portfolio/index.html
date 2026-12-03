@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shimna | DevOps Engineer — Streamlining Infrastructure &amp; Automating Workflows. Portfolio showcasing Docker, Kubernetes, CI/CD, AWS, IaC, Linux, and Monitoring expertise." />
+  <title>Shimna | DevOps Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Deep Space Starfield Canvas -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula-glow nebula-top" aria-hidden="true"></div>
+  <div class="nebula-glow nebula-bottom" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Shimna | DevOps Engineer Home">
+        <span class="brand-glyph" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">SHIMNA<span class="accent-dot">.</span>DEV</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>SYSTEMS ONLINE &bull; AVAILABLE FOR DEVOPS ROLES</span>
+          </div>
+
+          <h1 class="hero-title">
+            Shimna <span class="title-divider" aria-hidden="true">|</span> <span class="neon-gradient">DevOps Engineer</span>
+          </h1>
+
+          <p class="hero-tagline">Streamlining Infrastructure &amp; Automating Workflows.</p>
+
+          <p class="hero-description">
+            Designing resilient cloud-native architectures, zero-downtime CI/CD pipelines, and automated infrastructure at scale. Turning complex operational bottlenecks into predictable, observable systems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Automated deployment pipeline status preview">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">shimna@orbit-cluster:~/infra</span>
+            </div>
+            <div class="terminal-body">
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">terraform apply -auto-approve</span></div>
+              <div class="term-line term-muted">aws_eks_cluster.prod: Creation complete after 4m12s</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">kubectl get nodes -o wide</span></div>
+              <div class="term-line term-success">node-01   Ready   control-plane   v1.30.2</div>
+              <div class="term-line term-success">node-02   Ready   worker          v1.30.2</div>
+              <div class="term-line term-success">node-03   Ready   worker          v1.30.2</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">pipeline status --env production</span></div>
+              <div class="term-line term-cyan">[OK] Build &rarr; Scan &rarr; Deploy &rarr; Verified (99.99% SLA)</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-cursor" aria-hidden="true">_</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 // MISSION BRIEF</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Bridging software engineering and reliable cloud operations through automation-first principles.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card">
+            <h3>Engineering Reliability at Scale</h3>
+            <p>
+              I am <strong>Shimna</strong>, a DevOps Engineer focused on building self-healing infrastructure, reproducible environments, and high-velocity delivery pipelines. I believe manual deployments and snowflake servers belong in the past.
+            </p>
+            <p>
+              From containerizing microservices with Docker and orchestrating workloads on Kubernetes to codifying multi-region AWS topologies with Terraform, my work emphasizes security, observability, and cost efficiency at every layer of the stack.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-label">Core Focus</span>
+                <span class="highlight-value">Cloud-Native &amp; GitOps</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Philosophy</span>
+                <span class="highlight-value">Everything as Code</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Reliability</span>
+                <span class="highlight-value">Observability-Driven Ops</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card glass-card">
+              <span class="metric-value neon-cyan">99.98%</span>
+              <span class="metric-label">Production Uptime</span>
+              <p class="metric-desc">Achieved across multi-AZ Kubernetes clusters with automated failover.</p>
+            </div>
+            <div class="metric-card glass-card">
+              <span class="metric-value neon-purple">75%</span>
+              <span class="metric-label">Faster Releases</span>
+              <p class="metric-desc">Cut deployment lead times using parallelized CI/CD stages.</p>
+            </div>
+            <div class="metric-card glass-card">
+              <span class="metric-value neon-emerald">100%</span>
+              <span class="metric-label">IaC Coverage</span>
+              <p class="metric-desc">Version-controlled cloud resources with drift detection enabled.</p>
+            </div>
+            <div class="metric-card glass-card">
+              <span class="metric-value neon-amber">&lt; 5m</span>
+              <span class="metric-label">Mean Time to Detect</span>
+              <p class="metric-desc">Proactive alerting via Prometheus, Grafana, and log aggregation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 // TECHNICAL ARSENAL</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Core DevOps competencies engineered for resilient, automated, and observable cloud systems.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Docker -->
+          <article class="skill-card skill-docker glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="10" width="4" height="4"></rect>
+                  <rect x="8" y="10" width="4" height="4"></rect>
+                  <rect x="13" y="10" width="4" height="4"></rect>
+                  <rect x="8" y="5" width="4" height="4"></rect>
+                  <rect x="13" y="5" width="4" height="4"></rect>
+                  <path d="M2 15h19c-.5 3.5-3.5 5-8 5H7c-3.5 0-5-2-5-5z"></path>
+                </svg>
+              </div>
+              <span class="skill-badge">Containerization</span>
+            </div>
+            <h3 class="skill-title">Docker</h3>
+            <p class="skill-desc">Multi-stage Dockerfiles, distroless image hardening, Compose stacks, and private registry lifecycle management.</p>
+            <ul class="skill-tags">
+              <li>Multi-stage Builds</li>
+              <li>Docker Compose</li>
+              <li>Image Scanning</li>
+            </ul>
+          </article>
+
+          <!-- Kubernetes -->
+          <article class="skill-card skill-k8s glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 20 6.5 20 17.5 12 22 4 17.5 4 6.5 12 2"></polygon>
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <line x1="12" y1="2" x2="12" y2="9"></line>
+                  <line x1="20" y1="17.5" x2="14.6" y2="13.5"></line>
+                  <line x1="4" y1="17.5" x2="9.4" y2="13.5"></line>
+                </svg>
+              </div>
+              <span class="skill-badge">Orchestration</span>
+            </div>
+            <h3 class="skill-title">Kubernetes</h3>
+            <p class="skill-desc">Production cluster operations, Helm charts, HPA autoscaling, RBAC policies, Ingress routing, and GitOps with ArgoCD.</p>
+            <ul class="skill-tags">
+              <li>EKS / K3s</li>
+              <li>Helm &amp; Kustomize</li>
+              <li>ArgoCD</li>
+            </ul>
+          </article>
+
+          <!-- CI/CD Pipelines -->
+          <article class="skill-card skill-cicd glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="18" cy="6" r="3"></circle>
+                  <circle cx="12" cy="18" r="3"></circle>
+                  <path d="M8.5 7.5L11 15"></path>
+                  <path d="M15.5 7.5L13 15"></path>
+                  <line x1="9" y1="6" x2="15" y2="6"></line>
+                </svg>
+              </div>
+              <span class="skill-badge">Automation</span>
+            </div>
+            <h3 class="skill-title">CI/CD Pipelines</h3>
+            <p class="skill-desc">End-to-end automated build, test, security gating, and blue-green or canary release workflows with zero manual handoffs.</p>
+            <ul class="skill-tags">
+              <li>GitHub Actions</li>
+              <li>Jenkins</li>
+              <li>GitLab CI</li>
+            </ul>
+          </article>
+
+          <!-- AWS Platforms -->
+          <article class="skill-card skill-aws glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                </svg>
+              </div>
+              <span class="skill-badge">Cloud Platform</span>
+            </div>
+            <h3 class="skill-title">AWS Platforms</h3>
+            <p class="skill-desc">Architecting high-availability VPC networks, IAM least-privilege policies, EC2, EKS, RDS, S3, Lambda, and CloudFront.</p>
+            <ul class="skill-tags">
+              <li>VPC &amp; IAM</li>
+              <li>EC2 / EKS / RDS</li>
+              <li>S3 &amp; Lambda</li>
+            </ul>
+          </article>
+
+          <!-- Infrastructure as Code -->
+          <article class="skill-card skill-iac glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </div>
+              <span class="skill-badge">Provisioning</span>
+            </div>
+            <h3 class="skill-title">Infrastructure as Code</h3>
+            <p class="skill-desc">Modular, reusable infrastructure blueprints with remote state locking, policy-as-code checks, and configuration management.</p>
+            <ul class="skill-tags">
+              <li>Terraform</li>
+              <li>Ansible</li>
+              <li>CloudFormation</li>
+            </ul>
+          </article>
+
+          <!-- Linux Administration -->
+          <article class="skill-card skill-linux glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <span class="skill-badge">Systems &amp; OS</span>
+            </div>
+            <h3 class="skill-title">Linux Administration</h3>
+            <p class="skill-desc">Kernel tuning, systemd service management, Bash/Python scripting, firewall hardening, networking, and storage troubleshooting.</p>
+            <ul class="skill-tags">
+              <li>Ubuntu / RHEL</li>
+              <li>Bash &amp; Python</li>
+              <li>Systemd &amp; SSH</li>
+            </ul>
+          </article>
+
+          <!-- Monitoring Tools -->
+          <article class="skill-card skill-monitoring glass-card">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <span class="skill-badge">Observability</span>
+            </div>
+            <h3 class="skill-title">Monitoring Tools</h3>
+            <p class="skill-desc">Full-stack metrics, distributed tracing, centralized log pipelines, SLO dashboards, and automated incident alerting.</p>
+            <ul class="skill-tags">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>ELK / CloudWatch</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 // DEPLOYED MISSIONS</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Selected infrastructure, automation, and observability initiatives built for production reliability.</p>
+        </div>
+
+        <div class="projects-filter" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="kubernetes">Kubernetes</button>
+          <button type="button" class="filter-btn" data-filter="cicd">CI/CD</button>
+          <button type="button" class="filter-btn" data-filter="iac">Cloud &amp; IaC</button>
+          <button type="button" class="filter-btn" data-filter="monitoring">Observability</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-category="kubernetes iac">
+            <div class="project-meta">
+              <span class="project-tag">EKS &bull; Terraform</span>
+              <span class="project-status">Production</span>
+            </div>
+            <h3 class="project-title">Multi-AZ AWS EKS GitOps Platform</h3>
+            <p class="project-desc">
+              Provisioned a production-grade Kubernetes platform on AWS EKS using modular Terraform, complete with VPC peering, Karpenter node autoscaling, and ArgoCD GitOps delivery.
+            </p>
+            <ul class="project-stack">
+              <li>AWS EKS</li>
+              <li>Terraform</li>
+              <li>ArgoCD</li>
+              <li>Helm</li>
+            </ul>
+          </article>
+
+          <article class="project-card glass-card" data-category="cicd">
+            <div class="project-meta">
+              <span class="project-tag">CI/CD &bull; Security</span>
+              <span class="project-status">Automated</span>
+            </div>
+            <h3 class="project-title">Zero-Downtime Canary CI/CD Pipeline</h3>
+            <p class="project-desc">
+              Engineered a GitHub Actions &amp; Docker pipeline with automated unit testing, Trivy container vulnerability scanning, SBOM generation, and progressive canary rollouts.
+            </p>
+            <ul class="project-stack">
+              <li>GitHub Actions</li>
+              <li>Docker</li>
+              <li>Trivy</li>
+              <li>Nginx Ingress</li>
+            </ul>
+          </article>
+
+          <article class="project-card glass-card" data-category="monitoring">
+            <div class="project-meta">
+              <span class="project-tag">Observability &bull; SRE</span>
+              <span class="project-status">24/7 Telemetry</span>
+            </div>
+            <h3 class="project-title">Unified Observability &amp; Alerting Stack</h3>
+            <p class="project-desc">
+              Deployed Prometheus, Grafana, and Loki across microservices clusters to unify metrics and logs, cutting incident triage time by 60% with SLO-based Alertmanager routing.
+            </p>
+            <ul class="project-stack">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Loki</li>
+              <li>Alertmanager</li>
+            </ul>
+          </article>
+
+          <article class="project-card glass-card" data-category="iac">
+            <div class="project-meta">
+              <span class="project-tag">Linux &bull; Ansible</span>
+              <span class="project-status">Hardened</span>
+            </div>
+            <h3 class="project-title">Automated Linux Server Hardening</h3>
+            <p class="project-desc">
+              Built idempotent Ansible playbooks to provision, CIS-harden, and patch fleets of Ubuntu and RHEL instances, enforcing SSH key rotation, UFW rules, and auditd logging.
+            </p>
+            <ul class="project-stack">
+              <li>Ansible</li>
+              <li>Linux</li>
+              <li>Bash</li>
+              <li>CIS Benchmarks</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 // OPEN COMMS</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Looking to scale your infrastructure or automate your delivery pipeline? Let&rsquo;s connect.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card">
+            <h3>Direct Channels</h3>
+            <p class="contact-intro">
+              Available for full-time DevOps / SRE roles, cloud architecture consulting, and infrastructure automation projects.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:shimna.devops@example.com" class="contact-link-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="link-label">Email</strong>
+                    <span class="link-value">shimna.devops@example.com</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="link-label">GitHub</strong>
+                    <span class="link-value">github.com/shimna-devops</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="link-label">LinkedIn</strong>
+                    <span class="link-value">linkedin.com/in/shimna-devops</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form glass-card" id="contact-form" novalidate>
+            <h3>Send a Transmission</h3>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required autocomplete="email" />
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your infrastructure goals..." required></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Transmit Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-brand">Shimna | DevOps Engineer</p>
+      <p class="footer-tagline">Streamlining Infrastructure &amp; Automating Workflows.</p>
+      <p class="footer-copy">&copy; <span id="current-year"></span> Shimna. Built with pure HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
